@@ -1,34 +1,26 @@
-@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Almarai:wght@400;700;800&display=swap');
 @import 'tailwindcss';
+
 @theme {
-  --font-sans: 'Geist', system-ui, 'Segoe UI', Tahoma, sans-serif;
-  --color-ink: #181818;
-  --color-teal: #7c3aed;
-  --color-line: #e3e3e3;
+  --font-serif: 'Fraunces', Georgia, serif;
+  --font-sans: 'Inter', 'Almarai', system-ui, sans-serif;
+  --color-paper: #faf6ef;
+  --color-paper2: #f2ebdf;
+  --color-ink: #1d1a17;
+  --color-wine: #7a1f2b;
+  --color-wine-soft: #f3e3e3;
+  --color-line: #ded3c2;
+  --color-muted: #6b6157;
 }
-html { font-family: var(--font-sans); }
-body { background-color: #ffffff; color: #181818; }
-h1, h2, h3, h4, h5, h6 { text-wrap: balance; }
+
+html { scroll-behavior: smooth; }
+body { background-color: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--font-serif); text-wrap: balance; letter-spacing: -0.01em; }
 p { text-wrap: pretty; }
-.heading-1 { font-size: var(--text-6xl); line-height: 1; font-weight: 600; }
-.heading-3 { font-size: var(--text-4xl); line-height: 2.5rem; font-weight: 600; }
-.heading-5 { font-size: var(--text-2xl); line-height: 2rem; font-weight: 600; }
-.heading-6 { font-size: var(--text-xl); line-height: 1.75rem; font-weight: 600; }
-.title-1 { font-size: var(--text-xl); line-height: 1.75rem; font-weight: 500; }
-.title-2 { font-size: var(--text-lg); line-height: 1.75rem; font-weight: 500; }
-.title-3 { font-size: var(--text-base); line-height: 1.5rem; font-weight: 500; }
-.title-4 { font-size: var(--text-sm); line-height: 1.25rem; font-weight: 500; }
-.body-3 { font-size: var(--text-base); line-height: 1.5rem; font-weight: 400; }
-.body-5 { font-size: var(--text-sm); line-height: 1.25rem; font-weight: 500; }
-.body-6 { font-size: var(--text-sm); line-height: 1.25rem; font-weight: 400; }
-.button-md { font-size: var(--text-base); line-height: 1.5rem; font-weight: 600; }
-.button-sm { font-size: var(--text-sm); line-height: 1.25rem; font-weight: 600; }
-.caption-2 { font-size: var(--text-sm); line-height: 1.25rem; font-weight: 400; }
-.caption-4 { font-size: var(--text-xs); line-height: 1rem; font-weight: 500; }
-.caption-5 { font-size: var(--text-xs); line-height: 1rem; font-weight: 400; }
-.motion-base { transition-timing-function: cubic-bezier(0.22,1,0.36,1); transition-duration: 500ms; }
-.motion-hover { transition-timing-function: cubic-bezier(0.22,1,0.36,1); transition-duration: 300ms; }
-:focus-visible { outline: 2px solid #7c3aed; outline-offset: 2px; }
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; transform: none !important; }
-}
+html[dir='rtl'] h1, html[dir='rtl'] h2, html[dir='rtl'] h3 { font-family: 'Almarai', system-ui, sans-serif; letter-spacing: 0; }
+html[dir='rtl'] body { font-family: 'Almarai', system-ui, sans-serif; }
+.eyebrow { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-wine); font-weight: 600; }
+html[dir='rtl'] .eyebrow { letter-spacing: 0; }
+.rule { border-top: 1px solid var(--color-line); }
+:focus-visible { outline: 2px solid var(--color-wine); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; } }
